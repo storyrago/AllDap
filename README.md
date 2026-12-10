@@ -4,7 +4,8 @@
 
 문서를 올리면 출처가 표시되는 한국어 RAG 챗봇을 만들어주고, 그 챗봇이 얼마나 정확한지 자동 평가 리포트로 증명하는 서비스.
 
-site: **https://all-dap.vercel.app**
+> **운영 상태:** 2026-09-07에 Vercel, AWS EC2, RDS로 배포해 운영했고, 백엔드는 2026-11-18에, 프런트는 2026-12에 내렸습니다.
+> 동작하는 모습은 아래 [Demo](#demo)의 녹화로 볼 수 있습니다.
 
 <br/>
 
@@ -81,6 +82,8 @@ PDF · DOCX · HWPX 를 올리면 파싱 → 청킹 → 임베딩이 백그라�
         data-app-base="https://all-dap.vercel.app"></script>
 ```
 
+> `alldap.duckdns.org` 와 `all-dap.vercel.app` 은 운영 당시의 주소입니다. 지금은 서버를 내려서 이 주소로는 위젯이 뜨지 않습니다.
+>
 > `data-app-base` 는 **영구히 필요합니다.** 위젯 JS 는 Spring 이 주는데 채팅 화면은 Vercel 에 있어
 > 두 origin 이 다릅니다. 빠지면 iframe 이 Spring 을 가리켜 `X-Frame-Options` 로 막힙니다.
 > 봇의 [내보내기] 화면이 이 값을 항상 넣어주므로, 그 화면에서 복사하면 신경 쓸 일이 없습니다.
@@ -111,6 +114,8 @@ PDF · DOCX · HWPX 를 올리면 파싱 → 청킹 → 임베딩이 백그라�
 <div align='center'>
         <img width="1000" alt="AllDap 시스템 아키텍처" src="docs/assets/architecture.png" />
 </div>
+
+아래 표는 운영 당시(2026-09-07 ~ 2026-11-18)의 구성입니다. 지금은 Vercel, EC2, RDS를 모두 내렸고 로컬에서만 띄웁니다.
 
 | 경계 | 무엇이 도나 | 어떻게 배포되나 |
 |---|---|---|
